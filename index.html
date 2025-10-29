@@ -1,0 +1,976 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>O Mega Pacote de Ideias para Marketing com CHATGPT</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Poppins', 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background-color: #1a1a1a;
+        }
+
+        /* ===== HERO SECTION ===== */
+        .hero {
+            background: linear-gradient(135deg, #1a1a1a 0%, #2d2d2d 100%);
+            color: white;
+            padding: 60px 20px;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: -50%;
+            right: -10%;
+            width: 400px;
+            height: 400px;
+            background: rgba(212, 175, 55, 0.08);
+            border-radius: 50%;
+            z-index: 0;
+        }
+
+        .hero-content {
+            max-width: 900px;
+            margin: 0 auto;
+            position: relative;
+            z-index: 1;
+        }
+
+        .hero h1 {
+            font-size: 2.8rem;
+            font-weight: 800;
+            margin-bottom: 20px;
+            line-height: 1.2;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+        }
+
+        .hero h1 .highlight {
+            color: #D4AF37;
+            display: block;
+            font-size: 3.2rem;
+        }
+
+        .hero .subheadline {
+            font-size: 1.3rem;
+            margin-bottom: 40px;
+            line-height: 1.5;
+            font-weight: 300;
+            opacity: 0.95;
+        }
+
+        .cta-button {
+            display: inline-block;
+            background: linear-gradient(135deg, #D4AF37 0%, #F0E68C 100%);
+            color: #1a1a1a;
+            padding: 18px 50px;
+            font-size: 1.2rem;
+            font-weight: 700;
+            border: none;
+            border-radius: 50px;
+            cursor: pointer;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            box-shadow: 0 10px 30px rgba(212, 175, 55, 0.4);
+            transition: all 0.3s ease;
+            text-decoration: none;
+            margin: 10px 5px;
+        }
+
+        .cta-button:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 15px 40px rgba(212, 175, 55, 0.6);
+            background: linear-gradient(135deg, #F0E68C 0%, #D4AF37 100%);
+        }
+
+        .urgency-badge {
+            display: inline-block;
+            background: rgba(212, 175, 55, 0.15);
+            border: 2px solid #D4AF37;
+            color: #D4AF37;
+            padding: 12px 30px;
+            border-radius: 30px;
+            font-weight: 700;
+            margin-top: 20px;
+            font-size: 1rem;
+            animation: pulse 2s infinite;
+        }
+
+        @keyframes pulse {
+
+            0%,
+            100% {
+                opacity: 1;
+            }
+
+            50% {
+                opacity: 0.7;
+            }
+        }
+
+        /* ===== VIDEO SECTION ===== */
+        .video-section {
+            background: #0f0f0f;
+            padding: 60px 20px;
+            text-align: center;
+        }
+
+        .video-container {
+            max-width: 800px;
+            margin: 0 auto;
+            display: flex;
+            gap: 40px;
+            align-items: center;
+            flex-wrap: wrap;
+        }
+
+        .video-player {
+            flex: 1;
+            min-width: 280px;
+            background: #1a1a1a;
+            border: 3px solid #D4AF37;
+            border-radius: 15px;
+            aspect-ratio: 16 / 9;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            position: relative;
+            overflow: hidden;
+            box-shadow: 0 10px 40px rgba(212, 175, 55, 0.25);
+        }
+
+        .video-player::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: linear-gradient(135deg, #1a1a1a 0%, #2d2d2d 100%);
+            opacity: 0.3;
+            z-index: 1;
+        }
+
+        .play-button {
+            width: 80px;
+            height: 80px;
+            background: #D4AF37;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            cursor: pointer;
+            z-index: 2;
+            box-shadow: 0 5px 20px rgba(212, 175, 55, 0.3);
+            transition: all 0.3s ease;
+        }
+
+        .play-button:hover {
+            transform: scale(1.1);
+            box-shadow: 0 8px 30px rgba(212, 175, 55, 0.5);
+        }
+
+        .play-button::after {
+            content: '▶';
+            color: #1a1a1a;
+            font-size: 2rem;
+            margin-left: 5px;
+        }
+
+        .video-text {
+            flex: 1;
+            min-width: 280px;
+            text-align: left;
+        }
+
+        .video-text h3 {
+            color: #D4AF37;
+            font-size: 1.5rem;
+            margin-bottom: 15px;
+        }
+
+        .video-text p {
+            color: #ccc;
+            font-size: 1rem;
+            line-height: 1.6;
+        }
+
+        /* ===== BENEFÍCIOS SECTION ===== */
+        .benefits {
+            background: #1a1a1a;
+            padding: 80px 20px;
+        }
+
+        .section-title {
+            text-align: center;
+            font-size: 2.2rem;
+            color: #D4AF37;
+            margin-bottom: 60px;
+            font-weight: 800;
+        }
+
+        .benefits-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 30px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .benefit-card {
+            background: #2d2d2d;
+            padding: 40px 30px;
+            border-radius: 15px;
+            text-align: center;
+            box-shadow: 0 5px 20px rgba(0, 0, 0, 0.3);
+            transition: all 0.3s ease;
+            border-top: 4px solid #D4AF37;
+        }
+
+        .benefit-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 40px rgba(212, 175, 55, 0.2);
+            background: #353535;
+        }
+
+        .benefit-icon {
+            font-size: 3rem;
+            margin-bottom: 20px;
+        }
+
+        .benefit-card h3 {
+            color: #D4AF37;
+            font-size: 1.3rem;
+            margin-bottom: 15px;
+            font-weight: 700;
+        }
+
+        .benefit-card p {
+            color: #aaa;
+            font-size: 0.95rem;
+            line-height: 1.6;
+        }
+
+        /* ===== PRODUTO SECTION ===== */
+        .product-section {
+            background: #0f0f0f;
+            padding: 80px 20px;
+        }
+
+        .product-container {
+            max-width: 1000px;
+            margin: 0 auto;
+        }
+
+        .product-highlight {
+            background: linear-gradient(135deg, #1a1a1a 0%, #2d2d2d 100%);
+            border: 2px solid #D4AF37;
+            color: white;
+            padding: 40px;
+            border-radius: 15px;
+            margin-bottom: 40px;
+            text-align: center;
+        }
+
+        .product-highlight h2 {
+            font-size: 2.2rem;
+            margin-bottom: 20px;
+            font-weight: 800;
+            color: #D4AF37;
+        }
+
+        .product-number {
+            font-size: 3.5rem;
+            color: #D4AF37;
+            font-weight: 800;
+            margin: 20px 0;
+            text-shadow: 0 0 20px rgba(212, 175, 55, 0.3);
+        }
+
+        .bonus-box {
+            background: rgba(212, 175, 55, 0.1);
+            border: 3px dashed #D4AF37;
+            padding: 30px;
+            border-radius: 15px;
+            margin: 30px 0;
+            text-align: center;
+        }
+
+        .bonus-box h3 {
+            color: #D4AF37;
+            font-size: 1.8rem;
+            font-weight: 800;
+            margin-bottom: 10px;
+        }
+
+        .bonus-box p {
+            color: #D4AF37;
+            font-size: 1.1rem;
+            font-weight: 600;
+        }
+
+        .categories {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 20px;
+            margin-top: 40px;
+        }
+
+        .category-item {
+            background: #1a1a1a;
+            padding: 20px;
+            border-radius: 10px;
+            border-left: 4px solid #D4AF37;
+        }
+
+        .category-item h4 {
+            color: #D4AF37;
+            font-size: 1.1rem;
+            margin-bottom: 8px;
+            font-weight: 700;
+        }
+
+        .category-item p {
+            color: #999;
+            font-size: 0.9rem;
+        }
+
+        /* ===== DEPOIMENTOS SECTION ===== */
+        .testimonials {
+            background: #1a1a1a;
+            padding: 80px 20px;
+        }
+
+        .testimonials-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .testimonial-card {
+            background: #2d2d2d;
+            padding: 40px;
+            border-radius: 15px;
+            box-shadow: 0 5px 20px rgba(0, 0, 0, 0.3);
+            border-left: 4px solid #D4AF37;
+        }
+
+        .testimonial-quote {
+            color: #D4AF37;
+            font-size: 1.3rem;
+            font-weight: 700;
+            margin-bottom: 15px;
+        }
+
+        .testimonial-text {
+            color: #aaa;
+            font-size: 0.95rem;
+            line-height: 1.6;
+            margin-bottom: 25px;
+            font-style: italic;
+        }
+
+        .testimonial-author {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+        }
+
+        .author-avatar {
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            background: linear-gradient(135deg, #D4AF37, #F0E68C);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #1a1a1a;
+            font-weight: 700;
+            font-size: 1.2rem;
+        }
+
+        .author-info h4 {
+            color: #D4AF37;
+            font-size: 1rem;
+            margin-bottom: 3px;
+            font-weight: 700;
+        }
+
+        .author-info p {
+            color: #777;
+            font-size: 0.85rem;
+        }
+
+        /* ===== GARANTIA SECTION ===== */
+        .guarantee {
+            background: linear-gradient(135deg, #1a1a1a 0%, #2d2d2d 100%);
+            border-top: 3px solid #D4AF37;
+            border-bottom: 3px solid #D4AF37;
+            color: white;
+            padding: 80px 20px;
+            text-align: center;
+        }
+
+        .guarantee-content {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .guarantee-content h2 {
+            font-size: 2.2rem;
+            margin-bottom: 30px;
+            font-weight: 800;
+            color: #D4AF37;
+        }
+
+        .guarantee-badge {
+            display: inline-flex;
+            flex-direction: column;
+            background: rgba(212, 175, 55, 0.1);
+            border: 3px solid #D4AF37;
+            color: #D4AF37;
+            padding: 30px;
+            border-radius: 50%;
+            width: 150px;
+            height: 150px;
+            align-items: center;
+            justify-content: center;
+            margin: 30px 0;
+            box-shadow: 0 10px 30px rgba(212, 175, 55, 0.2);
+            font-weight: 700;
+            font-size: 1.1rem;
+        }
+
+        .guarantee-badge .icon {
+            font-size: 2.5rem;
+            margin-bottom: 10px;
+        }
+
+        .guarantee-content p {
+            font-size: 1.05rem;
+            line-height: 1.7;
+            margin: 20px 0;
+            opacity: 0.95;
+            color: #ccc;
+        }
+
+        /* ===== FINAL CTA SECTION ===== */
+        .final-cta {
+            background: #0f0f0f;
+            padding: 60px 20px;
+            text-align: center;
+        }
+
+        .final-cta-content {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .final-cta h2 {
+            color: #D4AF37;
+            font-size: 2rem;
+            margin-bottom: 30px;
+            font-weight: 800;
+        }
+
+        .final-cta .urgency-text {
+            color: #D4AF37;
+            font-size: 1.1rem;
+            font-weight: 700;
+            margin-top: 30px;
+        }
+
+        /* ===== FOOTER ===== */
+        footer {
+            background: #000;
+            color: #888;
+            text-align: center;
+            padding: 30px 20px;
+            font-size: 0.9rem;
+            border-top: 2px solid #D4AF37;
+        }
+
+        /* ===== POPUP LEAD CAPTURE ===== */
+.popup-overlay {
+  display: none;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.7);
+  justify-content: center;
+  align-items: center;
+  z-index: 9999;
+}
+
+.popup-box {
+  background: #1a1a1a;
+  border: 2px solid #D4AF37;
+  border-radius: 15px;
+  padding: 40px 30px;
+  max-width: 400px;
+  text-align: center;
+  color: white;
+  box-shadow: 0 10px 30px rgba(212, 175, 55, 0.3);
+  position: relative;
+  animation: popupFadeIn 0.4s ease;
+}
+
+.popup-box h2 {
+  color: #D4AF37;
+  margin-bottom: 15px;
+  font-size: 1.5rem;
+}
+
+.popup-box p {
+  color: #ccc;
+  font-size: 0.95rem;
+  margin-bottom: 20px;
+}
+
+.popup-form input {
+  width: 100%;
+  padding: 12px;
+  margin: 8px 0;
+  border-radius: 8px;
+  border: 1px solid #555;
+  background: #2d2d2d;
+  color: white;
+  font-size: 1rem;
+}
+
+.popup-form input:focus {
+  outline: 1px solid #D4AF37;
+}
+
+.popup-btn {
+  width: 100%;
+  padding: 14px;
+  background: linear-gradient(135deg, #D4AF37 0%, #F0E68C 100%);
+  color: #1a1a1a;
+  border: none;
+  border-radius: 8px;
+  font-weight: 700;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  margin-top: 10px;
+}
+
+.popup-btn:hover {
+  transform: scale(1.03);
+  box-shadow: 0 5px 20px rgba(212, 175, 55, 0.5);
+}
+
+.popup-close {
+  position: absolute;
+  top: 15px;
+  right: 20px;
+  color: #D4AF37;
+  font-size: 1.8rem;
+  cursor: pointer;
+}
+
+@keyframes popupFadeIn {
+  from { opacity: 0; transform: translateY(-20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+
+        /* ===== RESPONSIVIDADE ===== */
+        @media (max-width: 768px) {
+            .hero h1 {
+                font-size: 2rem;
+            }
+
+            .hero h1 .highlight {
+                font-size: 2.3rem;
+            }
+
+            .hero .subheadline {
+                font-size: 1.1rem;
+            }
+
+            .section-title {
+                font-size: 1.8rem;
+            }
+
+            .product-number {
+                font-size: 2.8rem;
+            }
+
+            .cta-button {
+                padding: 15px 40px;
+                font-size: 1rem;
+            }
+
+            .video-container {
+                flex-direction: column;
+                gap: 30px;
+            }
+
+            .benefits-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .testimonials-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .guarantee-badge {
+                width: 120px;
+                height: 120px;
+                font-size: 0.9rem;
+            }
+
+            .guarantee-badge .icon {
+                font-size: 2rem;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .hero {
+                padding: 40px 15px;
+            }
+
+            .hero h1 {
+                font-size: 1.6rem;
+            }
+
+            .hero h1 .highlight {
+                font-size: 1.8rem;
+            }
+
+            .hero .subheadline {
+                font-size: 1rem;
+            }
+
+            .cta-button {
+                padding: 12px 30px;
+                font-size: 0.9rem;
+            }
+
+            .section-title {
+                font-size: 1.5rem;
+            }
+
+            .benefit-card {
+                padding: 25px 20px;
+            }
+
+            .benefit-icon {
+                font-size: 2.5rem;
+            }
+
+            .product-highlight {
+                padding: 25px;
+            }
+
+            .product-highlight h2 {
+                font-size: 1.5rem;
+            }
+
+            .product-number {
+                font-size: 2.2rem;
+            }
+
+            .bonus-box h3 {
+                font-size: 1.3rem;
+            }
+
+            .testimonial-card {
+                padding: 25px;
+            }
+
+            .guarantee-content h2 {
+                font-size: 1.6rem;
+            }
+
+            .final-cta h2 {
+                font-size: 1.5rem;
+            }
+        }
+    </style>
+</head>
+
+<body> <!-- HERO SECTION -->
+
+    <!-- ===== POPUP LEAD CAPTURE ===== -->
+<div id="leadPopup" class="popup-overlay">
+  <div class="popup-box">
+    <span class="popup-close" id="closePopup">&times;</span>
+    <h2>🎁 Receba 50 Prompts Exclusivos Grátis!</h2>
+    <p>Deixe seus dados e receba agora uma amostra gratuita do Mega Pacote de Ideias para Marketing com CHATGPT.</p>
+    
+    <form id="leadForm" class="popup-form" action="https://formspree.io/f/xvgvabbn" method="POST">
+  <input type="text" name="nome" placeholder="Seu nome completo" required>
+  <input type="email" name="email" placeholder="Seu melhor e-mail" required>
+  <input type="tel" name="telefone" placeholder="Seu número de WhatsApp" required pattern="[0-9\s\-\+\(\)]{8,15}">
+  <!-- opcional: redirecionar para página de obrigado -->
+  <input type="hidden" name="_next" value="https://seusite.com/obrigado.html">
+  <button type="submit" class="popup-btn">Quero Receber!</button>
+  </div>
+</form>
+
+</div>
+
+<script>
+  // Exibe o popup após 5 segundos
+  window.addEventListener('load', () => {
+    setTimeout(() => {
+      document.getElementById('leadPopup').style.display = 'flex';
+    }, 5000);
+  });
+
+  // Fecha o popup
+  document.getElementById('closePopup').addEventListener('click', () => {
+    document.getElementById('leadPopup').style.display = 'none';
+  });
+
+  // Fecha clicando fora
+  window.addEventListener('click', (e) => {
+    const popup = document.getElementById('leadPopup');
+    if (e.target === popup) popup.style.display = 'none';
+  });
+</script>
+
+
+    <section class="hero">
+        <div class="hero-content">
+            <h1> PARE DE PERDER TEMPO E DINHEIRO! <span class="highlight">Use os 2.000 Prompts Prontos que já geraram
+                    R$1 Milhão em Vendas</span> </h1>
+            <p class="subheadline"> O <strong>Mega Pacote de Ideias para Marketing com CHATGPT</strong> é a sua
+                biblioteca definitiva com 2.000 comandos exclusivos e testados, organizados em 8 categorias, para você
+                criar campanhas de marketing digital de alta conversão em minutos, mesmo que você nunca tenha usado o
+                CHATGPT antes. </p> <a href="https://pay.kiwify.com.br/VE71Q4A" class="cta-button">QUERO MEU MEGA PACOTE
+                AGORA!</a>
+            <div class="urgency-badge">⚡ +500 Prompts GRÁTIS por tempo limitado!</div>
+        </div>
+    </section> <!-- VIDEO SECTION --> <!-- VIDEO SECTION -->
+    <section class="video-section">
+        <div class="video-container">
+            <div class="video-player">
+              <iframe 
+    width="100%" 
+    height="315" 
+    src="https://www.youtube.com/embed/kUgREnEyyxU?autoplay=1&mute=1" 
+    title="Vídeo de Apresentação" 
+    frameborder="0" 
+    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+    allowfullscreen>
+</iframe>
+            </div>
+            <div class="video-text">
+                <h3>Assista ao Vídeo de Apresentação</h3>
+                <p>Descubra como você pode transformar o CHATGPT em seu assistente de marketing 24h por dia, gerando
+                    ideias ilimitadas, copies vencedoras e campanhas de alta conversão em minutos. Veja exemplos reais
+                    de prompts em ação e como nossos clientes estão multiplicando seus resultados.</p>
+            </div>
+        </div>
+    </section> <!-- BENEFÍCIOS SECTION -->
+    <section class="benefits">
+        <h2 class="section-title">Por que o Mega Pacote é a sua Vantagem Competitiva</h2>
+        <div class="benefits-grid">
+            <div class="benefit-card">
+                <div class="benefit-icon">⏱️</div>
+                <h3>Economize 20h por Semana</h3>
+                <p>Pare de perder tempo pensando. Copie, cole e gere conteúdo de qualidade instantaneamente.</p>
+            </div>
+            <div class="benefit-card">
+                <div class="benefit-icon">🚀</div>
+                <h3>Crie Campanhas Vencedoras em Minutos</h3>
+                <p>Tenha em mãos os prompts que foram lapidados com milhares de testes e geram resultados comprovados.
+                </p>
+            </div>
+            <div class="benefit-card">
+                <div class="benefit-icon">🧠</div>
+                <h3>Domine o CHATGPT como um Expert</h3>
+                <p>Aprenda a extrair o máximo da IA, usando comandos avançados que 99% dos usuários desconhecem.</p>
+            </div>
+            <div class="benefit-card">
+                <div class="benefit-icon">💰</div>
+                <h3>Multiplique Seus Lucros</h3>
+                <p>Foque no que realmente importa: estratégia e vendas, deixando a criação de texto para a IA.</p>
+            </div>
+        </div>
+    </section> <!-- PRODUTO SECTION -->
+    <section class="product-section">
+        <div class="product-container">
+            <div class="product-highlight">
+                <h2>O que você vai receber no seu Mega Pacote de Ideias</h2>
+                <div class="product-number">1.500</div>
+                <p style="font-size: 1.3rem; margin-bottom: 20px;"><strong>Prompts Exclusivos e Testados</strong> para
+                    Marketing Digital com CHATGPT</p>
+                <div class="bonus-box">
+                    <h3>🎁 BÔNUS EXCLUSIVO</h3>
+                    <p>Ganhe mais <strong>500 Prompts GRÁTIS</strong> (já inclusos no pacote)</p>
+                </div>
+            </div>
+            <h3 style="color: #D4AF37; font-size: 1.5rem; margin-bottom: 30px; text-align: center;">Todos os prompts são
+                organizados em categorias para uso imediato:</h3>
+            <div class="categories">
+                <div class="category-item">
+                    <h4>✍️ Copywriting Vencedor</h4>
+                    <p>Headlines, CTAs, Textos de Venda (AIDA, PAS)</p>
+                </div>
+                <div class="category-item">
+                    <h4>📱 Redes Sociais</h4>
+                    <p>Posts para Instagram, Facebook, LinkedIn, Scripts para Reels/TikTok</p>
+                </div>
+                <div class="category-item">
+                    <h4>📧 E-mail Marketing</h4>
+                    <p>Sequências de nutrição, vendas, abandono de carrinho</p>
+                </div>
+                <div class="category-item">
+                    <h4>🔗 Funis de Vendas</h4>
+                    <p>Scripts para webinars, lançamentos e perpétuo</p>
+                </div>
+                <div class="category-item">
+                    <h4>📢 Anúncios (Meta/Google Ads)</h4>
+                    <p>Copies de alta performance e segmentação</p>
+                </div>
+                <div class="category-item">
+                    <h4>📝 Criação de Conteúdo</h4>
+                    <p>Ideias de blog posts, e-books e roteiros</p>
+                </div>
+                <div class="category-item">
+                    <h4>🔍 SEO</h4>
+                    <p>Otimização de textos, pesquisa de palavras-chave</p>
+                </div>
+                <div class="category-item">
+                    <h4>⭐ E MUITO MAIS!</h4>
+                    <p>Estratégia, automação, análise e muito mais</p>
+                </div>
+            </div>
+        </div>
+    </section> <!-- DEPOIMENTOS SECTION -->
+    <section class="testimonials">
+        <h2 class="section-title">Quem já está transformando o marketing com o Mega Pacote</h2>
+        <div class="testimonials-grid">
+            <div class="testimonial-card">
+                <div class="testimonial-quote">"Minhas vendas triplicaram em 30 dias!"</div>
+                <div class="testimonial-text"> "Eu estava travada no Instagram, sem ideias de posts. O pacote me deu um
+                    arsenal de conteúdo. Em um mês, minhas vendas de infoprodutos triplicaram. É o melhor investimento
+                    que fiz este ano!" </div>
+                <div class="testimonial-author">
+                    <div class="author-avatar">AP</div>
+                    <div class="author-info">
+                        <h4>Ana Paula Silva</h4>
+                        <p>Criadora de Conteúdo e Afiliada</p>
+                    </div>
+                </div>
+            </div>
+            <div class="testimonial-card">
+                <div class="testimonial-quote">"Economizei R$5.000 em Copywriter!"</div>
+                <div class="testimonial-text"> "Eu ia contratar um copywriter, mas decidi testar o pacote. A qualidade
+                    dos textos gerados é impressionante. Economia de tempo e dinheiro absurda. Indico para todos os meus
+                    colegas de agência!" </div>
+                <div class="testimonial-author">
+                    <div class="author-avatar">RM</div>
+                    <div class="author-info">
+                        <h4>Ricardo Mendes</h4>
+                        <p>Profissional de Marketing Digital</p>
+                    </div>
+                </div>
+            </div>
+            <div class="testimonial-card">
+                <div class="testimonial-quote">"Meu ROI aumentou 250% em 60 dias!"</div>
+                <div class="testimonial-text"> "Como afiliado, eu precisava de conteúdo de qualidade constantemente. Com
+                    os prompts, criei campanhas de alta conversão sem depender de freelancers. Meu ROI disparou!
+                    Recomendo demais!" </div>
+                <div class="testimonial-author">
+                    <div class="author-avatar">JC</div>
+                    <div class="author-info">
+                        <h4>João Carlos</h4>
+                        <p>Afiliado e Empreendedor Digital</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section> <!-- GARANTIA SECTION -->
+    <section class="guarantee">
+        <div class="guarantee-content">
+            <h2>Risco Zero. Satisfação Garantida ou Seu Dinheiro de Volta.</h2>
+            <div class="guarantee-badge">
+                <div class="icon">🔒</div>
+                <div>Garantia 7 Dias</div>
+            </div>
+            <p> Temos tanta certeza da qualidade e do poder de conversão dos nossos prompts que oferecemos uma
+                <strong>Garantia Incondicional de 7 Dias</strong>. Se por qualquer motivo você não estiver 100%
+                satisfeito, basta nos enviar um e-mail e devolveremos 100% do seu investimento. Sem perguntas, sem
+                burocracia. </p>
+        </div>
+    </section> <!-- FINAL CTA SECTION -->
+    <section class="final-cta">
+        <div class="final-cta-content">
+            <h2>Não deixe para depois. Comece AGORA!</h2> <a href="https://pay.kiwify.com.br/VE71Q4A"
+                class="cta-button">SIM! EU QUERO ACELERAR MEUS RESULTADOS AGORA!</a>
+            <div class="final-cta" style="background: transparent; padding: 0; margin-top: 30px;">
+                <p class="urgency-text"> ⏰ Lembre-se: A oferta de <strong>+500 Prompts GRÁTIS</strong> é por tempo
+                    limitado. Não perca a chance de ter a biblioteca de prompts mais completa do mercado. </p>
+            </div>
+        </div>
+    </section> <!-- WHATSAPP FLOATING BUTTON --> <a href="https://wa.me/5513997914733" target="_blank"
+        class="whatsapp-button" id="whatsappButton"> Suporte Whatsapp </a>
+    <style>
+        /* WHATSAPP FLOATING BUTTON */
+        .whatsapp-button {
+            position: fixed;
+            bottom: 20px;
+            right: 20px;
+            background-color: #D4AF37;
+            color: white;
+            font-weight: bold;
+            padding: 15px 20px;
+            border-radius: 50px;
+            text-decoration: none;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            transition: all 0.3s ease;
+            z-index: 1000;
+        }
+
+        .whatsapp-button:hover {
+            transform: translateY(-5px) scale(1.05);
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.4);
+        }
+
+        /* OPTIONAL: pulse effect */
+        @keyframes pulseWhatsApp {
+
+            0%,
+            100% {
+                transform: scale(1);
+            }
+
+            50% {
+                transform: scale(1.1);
+            }
+        }
+
+        .whatsapp-button {
+            animation: pulseWhatsApp 2s infinite;
+        }
+    </style> <!-- FOOTER -->
+    <footer>
+        <p>&copy; 2024 O Mega Pacote de Ideias para Marketing com CHATGPT. Todos os direitos reservados.</p>
+    </footer>
+</body>
+
+</html>
